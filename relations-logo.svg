@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Relations logo"><title>Relations</title>
+<g stroke-linejoin="round">
+<rect x="62" y="49" width="110" height="110" rx="12" fill="#f83c81"/>
+<rect x="128" y="35" width="110" height="110" rx="11" transform="rotate(45 183 90)" fill="#ff514b" opacity=".96"/>
+<rect x="166" y="86" width="110" height="110" rx="12" fill="#ffa944" opacity=".90"/>
+<rect x="180" y="134" width="110" height="110" rx="11" transform="rotate(45 235 189)" fill="#f7dc46" opacity=".92"/>
+<rect x="145" y="169" width="110" height="110" rx="12" fill="#178345" opacity=".9"/>
+<rect x="82" y="174" width="110" height="110" rx="11" transform="rotate(45 137 229)" fill="#277fb6" opacity=".93"/>
+<rect x="34" y="131" width="110" height="110" rx="12" fill="#1c247c" opacity=".94"/>
+<rect x="31" y="78" width="110" height="110" rx="11" transform="rotate(45 86 133)" fill="#64158d" opacity=".92"/>
+</g><circle cx="160" cy="160" r="54" fill="none" stroke="#fffdf7" stroke-width="7"/><circle cx="160" cy="160" r="45" fill="#fffdf7"/><text x="160" y="178" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="57" font-weight="900" font-style="italic" fill="#19265f">R</text></svg>
