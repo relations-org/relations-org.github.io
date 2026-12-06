@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-06",
+  "collections": [
+    {
+      "code": "R",
+      "title": "Research programs",
+      "desc": "Questions and investigations."
+    },
+    {
+      "code": "D",
+      "title": "Development projects",
+      "desc": "Specific tools, systems and scientific infrastructure."
+    },
+    {
+      "code": "E",
+      "title": "Education programs",
+      "desc": "Learning experiences and capability development."
+    },
+    {
+      "code": "F",
+      "title": "Institutional functions",
+      "desc": "Work that enables research, collaboration and institutional continuity."
+    },
+    {
+      "code": "A",
+      "title": "Affiliated projects",
+      "desc": "Independent projects supported without assuming ownership or control."
+    }
+  ],
+  "projects": [
+    {
+      "id": "R01",
+      "legacy": "R01",
+      "collection": "R",
+      "title": "Intellectual Permeability",
+      "summary": "How newcomers discover, understand and enter unfamiliar systems.",
+      "status": "Open starter",
+      "duration": "45–60 min",
+      "task": "R01-A · Newcomer audit",
+      "inputs": [
+        [
+          "This Relations website",
+          "./"
+        ]
+      ],
+      "instructions": "Start at the homepage without relying on any background explanation. Record six observations: discovery, comprehension, affordances, participation, feedback, and development. For each, note an attempted action, what helped or blocked you, and a possible improvement. Mark untested stages explicitly.",
+      "output": "A one-page audit with a link or page name, six observations and at least one specific improvement.",
+      "canonicalUrl": "collaborator-package.html#r01",
+      "starterUrl": "contribute.html#starter-r01",
+      "legacyUrl": "collaborator-package.html#r01",
+      "contactRole": "Interim coordinator",
+      "contactUrl": "contact.html?project=R01#contact-options",
+      "acknowledgmentTargetBusinessDays": 5
+    },
+    {
+      "id": "D01",
+      "legacy": "R02",
+      "collection": "D",
+      "title": "Project Continuity and Contributor Access",
+      "summary": "Make existing projects independently recoverable and usable.",
+      "status": "Open starter",
+      "duration": "45 min",
+      "task": "D01-A · Continuity record",
+      "inputs": [
+        [
+          "MOTCS tagged release",
+          "https://github.com/ruleroftheuniverse-1/MOTCS/tree/control-infrastructure-v0.1.0"
+        ],
+        [
+          "Project continuity record fields",
+          "collaborator-package.html#project-continuity-record"
+        ]
+      ],
+      "instructions": "Create one record for the tagged project. Include the purpose, version, present limitations, artifact, permissions, potential next action, steward or unknown, and unresolved question. Distinguish facts in the source from assumptions.",
+      "output": "One editable record, with source links and one next action that a newcomer can identify.",
+      "canonicalUrl": "collaborator-package.html#d01",
+      "starterUrl": "contribute.html#starter-d01",
+      "legacyUrl": "collaborator-package.html#r02",
+      "contactRole": "Interim coordinator",
+      "contactUrl": "contact.html?project=D01#contact-options",
+      "acknowledgmentTargetBusinessDays": 5
+    },
+    {
+      "id": "E01",
+      "legacy": "R03",
+      "collection": "E",
+      "title": "Open Education / Indefinite University",
+      "summary": "Develop accessible, serious learning experiences outside credential requirements.",
+      "status": "Open starter",
+      "duration": "30–60 min",
+      "task": "E01-A · Learner and lesson review",
+      "inputs": [
+        [
+          "Mini-lesson starter",
+          "contribute.html#e01-starter"
+        ]
+      ],
+      "instructions": "Read the brief lesson starter about plausible versus verified claims. Flag essential vocabulary, propose a worked example and improve its learner exercise. No teaching experience required.",
+      "output": "A short revised outline or learner's report with an example and exercise.",
+      "canonicalUrl": "collaborator-package.html#e01",
+      "starterUrl": "contribute.html#starter-e01",
+      "legacyUrl": "collaborator-package.html#r03",
+      "contactRole": "Interim coordinator",
+      "contactUrl": "contact.html?project=E01#contact-options",
+      "acknowledgmentTargetBusinessDays": 5
+    },
+    {
+      "id": "F01",
+      "legacy": "R04",
+      "collection": "F",
+      "title": "Research and Public Writing",
+      "summary": "Support rigorous writing, evidence review and publication.",
+      "status": "Open starter",
+      "duration": "30–60 min",
+      "task": "F01-A · Reader's report",
+      "inputs": [
+        [
+          "VaaCoP introductory essay and framework",
+          "https://ruleroftheuniverse-1.github.io/research/vigilance/"
+        ]
+      ],
+      "instructions": "Read one publicly available section. Restate one argument fairly, identify its strongest objection, and point to a missing distinction or evidential need. Request other drafts if desired.",
+      "output": "A brief critique indicating the section read, argument, objection, and suggested revision.",
+      "canonicalUrl": "collaborator-package.html#f01",
+      "starterUrl": "contribute.html#starter-f01",
+      "legacyUrl": "collaborator-package.html#r04",
+      "contactRole": "Interim coordinator",
+      "contactUrl": "contact.html?project=F01#contact-options",
+      "acknowledgmentTargetBusinessDays": 5
+    },
+    {
+      "id": "D02",
+      "legacy": "R05",
+      "collection": "D",
+      "title": "Scientific Software and Reproducibility",
+      "summary": "Improve the inspectability of computational scientific workflows.",
+      "status": "Open starter",
+      "duration": "45–60 min",
+      "task": "D02-A · Documentation audit",
+      "inputs": [
+        [
+          "MOTCS v0.1 release",
+          "https://github.com/ruleroftheuniverse-1/MOTCS/tree/control-infrastructure-v0.1.0"
+        ],
+        [
+          "Reference paper",
+          "https://doi.org/10.1103/PhysRevA.108.033105"
+        ]
+      ],
+      "instructions": "Read the README and identify the current documented scope, limitations, prerequisites and one unclear entry point. Do not attempt hardware operation or make unsupported scientific claims.",
+      "output": "One documentation report with specific observations and suggested improvement; installation not required.",
+      "canonicalUrl": "collaborator-package.html#d02",
+      "starterUrl": "contribute.html#starter-d02",
+      "legacyUrl": "collaborator-package.html#r05",
+      "contactRole": "Interim coordinator",
+      "contactUrl": "contact.html?project=D02#contact-options",
+      "acknowledgmentTargetBusinessDays": 5
+    },
+    {
+      "id": "F02",
+      "legacy": "R06",
+      "collection": "F",
+      "title": "Institutional Opportunity Research and Outreach",
+      "summary": "Find credible institutional collaboration and funding pathways.",
+      "status": "Open starter",
+      "duration": "45–60 min",
+      "task": "F02-A · Opportunity brief",
+      "inputs": [
+        [
+          "Relations mission",
+          "./#what-are-we-building"
+        ],
+        [
+          "Project directory",
+          "projects.html"
+        ]
+      ],
+      "instructions": "Choose one public program, foundation, library, university or professional association that plausibly fits an existing project. Use its official materials. Record purpose, requirements, relevance, source/date, uncertainties and an appropriate next question. Do not contact anyone on Relations' behalf.",
+      "output": "One evidence-backed opportunity brief, not a claim of affiliation, funding, or invitation.",
+      "canonicalUrl": "collaborator-package.html#f02",
+      "starterUrl": "contribute.html#starter-f02",
+      "legacyUrl": "collaborator-package.html#r06",
+      "contactRole": "Interim coordinator",
+      "contactUrl": "contact.html?project=F02#contact-options",
+      "acknowledgmentTargetBusinessDays": 5
+    },
+    {
+      "id": "F03",
+      "legacy": "R07",
+      "collection": "F",
+      "title": "Founding Operations and Collaboration Experience",
+      "summary": "Make cooperation itself accessible, documented and accountable.",
+      "status": "Open starter",
+      "duration": "20–45 min",
+      "task": "F03-A · Reality check",
+      "inputs": [
+        [
+          "Homepage",
+          "./"
+        ],
+        [
+          "Collaborator package",
+          "collaborator-package.html"
+        ],
+        [
+          "Contribution pathway",
+          "contribute.html"
+        ]
+      ],
+      "instructions": "Read the site as a newcomer. Identify one confusing claim, one possible task you would actually consider, and what is missing to make it possible. Suggest one practical change.",
+      "output": "A short independent assessment with one actionable change.",
+      "canonicalUrl": "collaborator-package.html#f03",
+      "starterUrl": "contribute.html#starter-f03",
+      "legacyUrl": "collaborator-package.html#r07",
+      "contactRole": "Interim coordinator",
+      "contactUrl": "contact.html?project=F03#contact-options",
+      "acknowledgmentTargetBusinessDays": 5
+    },
+    {
+      "id": "A01",
+      "legacy": "R08",
+      "collection": "A",
+      "title": "Vigilance as a Cost of Participation (VaaCoP)",
+      "summary": "Investigate the resources consumed in preserving the ability to participate.",
+      "status": "Affiliated · open starter",
+      "duration": "30–60 min",
+      "task": "A01-A · Conceptual critique",
+      "inputs": [
+        [
+          "VaaCoP project and framework",
+          "https://ruleroftheuniverse-1.github.io/research/vigilance/"
+        ]
+      ],
+      "instructions": "Read the framework and identify a counterexample, ambiguity or alternative explanation. Alternatively try its Two Worlds Exercise without disclosing private experiences. VaaCoP remains independently stewarded; use its own contribution pathways if preferred.",
+      "output": "A short conceptual critique or non-sensitive comparative observation.",
+      "canonicalUrl": "collaborator-package.html#a01",
+      "starterUrl": "contribute.html#starter-a01",
+      "legacyUrl": "collaborator-package.html#r08",
+      "contactRole": "Interim coordinator",
+      "contactUrl": "contact.html?project=A01#contact-options",
+      "acknowledgmentTargetBusinessDays": 5
+    }
+  ]
+}
