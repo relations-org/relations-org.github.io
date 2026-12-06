@@ -16,3 +16,7 @@ main{padding:clamp(24px,3.6vw,49px)}.title{font-size:clamp(1.95rem,3.8vw,2.8rem)
 @media(max-width:900px){.cards,.pathways{grid-template-columns:1fr}.task-details{grid-template-columns:1fr;row-gap:0}.task-details dd{border:0;padding:0 0 .8rem}.task-details dt{padding:.65rem 0 .2rem}}
 @media(max-width:760px){.title{font-size:clamp(1.75rem,5vw,2.5rem)}main{padding:24px 18px}.cards,.pathways{gap:12px}.feature-card,.starter,.entry-card{padding:16px}.task-details{grid-template-columns:1fr}}
 @media(min-width:761px){.site-shell{--rail:240px}.site-shell.nav-collapsed{--rail:96px}}@media print{.cards,.pathways{display:block}.feature-card,.entry-card,.starter{box-shadow:none;margin:.8rem 0;break-inside:avoid}.actions,#contact-compose{display:none}.task-details{display:block}.task-details dt,.task-details dd{border:0;padding:.2rem 0}}
+
+/* Affiliation pathway */
+.pathways .affiliate-pathway{grid-column:1/-1;background:linear-gradient(145deg,#fff9f4,#f0efe3);}
+.sidebar nav a[aria-current="page"]{background:#f6e5e9;color:var(--accent-dark);font-weight:700;}
